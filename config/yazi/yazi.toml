@@ -1,10 +1,10 @@
 [opener]
 edit = [
-    { run = 'hx "%s"', block = true, for = "windows", desc = "Helix" },
+    { run = 'hx "%s"', block = true, desc = "Helix" },
 ]
 
 [open]
 prepend_rules = [
-    { url = "*.{toml,json,yaml,yml,md,txt,rs,ts,js,py,go,c,cpp,h,ps1,sh}", use = "edit" },
+    { url = "*.{toml,json,yaml,yml,md,txt,rs,ts,js,py,go,c,cpp,h,ps1,sh,zsh}", use = "edit" },
     { mime = "text/*", use = "edit" },
 ]
